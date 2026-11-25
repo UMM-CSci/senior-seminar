@@ -27,6 +27,7 @@ papers:
     time: 2026-11-14 12:00 PM
     room: Sci 3650
     slides: mccallslides.pdf
+    distinctionslides: true
 
   - title: Social Bias Across the LLM Lifecycle
     author: Katelyn Money
@@ -45,6 +46,7 @@ papers:
     time: 2026-11-14 1:45 PM
     room: Sci 3610
     slides: hannasslides.pdf
+    distinctionslides: true
 
   - title: Large Language Model Hallucinations and Mitigation Techniques
     author: Abhineswari Seelam
@@ -63,6 +65,7 @@ papers:
     time: 2026-11-14 2:15 PM
     room: Sci 3650
     slides: nelsonslides.pdf
+    distinctionslides: true
 
   - title: Machine Learning-Assisted Static Analysis
     author: Blake Thompson
